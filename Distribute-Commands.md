@@ -1,5 +1,3 @@
-# Distribute Commands
-
 **Hydrogen CLI** is packed with a set of `Distribute` commands to configure WSO2 Servers (precisely API Manager) with supported deployment patterns. The server specific commands are seperated with a tag to ignore the ambiguity and to focus on specific deployment configurations
 
 - [Distribute Commands](#distribute-commands)
