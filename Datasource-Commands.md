@@ -42,7 +42,7 @@ APIM Datasource commands (subjected by `datasource:apim`) are provided to help a
 
 As an added feature, the Hydrogen CLI is shipped with Docker support to create Docker containers for respective Databases. Following flags are to determine the creation of databases and to containerize
 
-- `--container` : Creates a Docker container locally for the selected Database (supported databases and Docker image versions can be found [here](Misc.md))
+- `--container` : Creates a Docker container locally for the selected Database (supported databases and Docker image versions can be found [here](https://github.com/athiththan11/hydrogen-cli/wiki/Misc))
 - `--generate` : Creates databases and tables related to the Datasource configuration inside the Container
 
 Execute the following `--help` command to list the supported flags and examples on how-to-use the `datasource:apim` command
@@ -96,7 +96,7 @@ IS Datasource commands (subjected by `datasource:is`) are provided to help and c
 
 As an added feature, the Hydrogen CLI is shipped with Docker support to create Docker containers for respective Databases. Following flags are to determine the creation of databases and to containerize
 
-- `--container` : Creates a Docker container locally for the selected Database (supported databases and Docker image versions can be found [here](Misc.md))
+- `--container` : Creates a Docker container locally for the selected Database (supported databases and Docker image versions can be found [here](https://github.com/athiththan11/hydrogen-cli/wiki/Misc))
 - `--generate` : Creates databases and tables related to the Datasource configuration inside the Container
 
 Execute the following `--help` command to list the supported flags and examples on how-to-use the `datasource:is` command
