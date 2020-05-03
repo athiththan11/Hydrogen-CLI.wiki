@@ -1,4 +1,4 @@
-**Hydrogen CLI** is packed with a set of `Distribute` commands to configure WSO2 Servers (precisely API Manager) with supported deployment patterns. The server specific commands are seperated with a tag to ignore the ambiguity and to focus on specific deployment configurations
+**Hydrogen CLI** is packed with a set of `Distribute` commands to configure WSO2 Servers (precisely API Manager) with supported deployment patterns. The server-specific commands are separated with a tag to ignore the ambiguity and to focus on specific deployment configurations
 
 - [Distribute Commands](#distribute-commands)
   - [Distribute APIM Commands](#distribute-apim-commands)
@@ -28,11 +28,11 @@ COMMANDS
 
 APIM Distribute commands (subjected by `distribute:apim`) are provided to help and configure deployment configurations of WSO2 API Manager supported deployment patterns (example: `IS-KM`, `Multiple GW`, and `Distributed`). The APIM Distribute command contains the following flags to configure the WSO2 API Manager servers
 
-- `--distributed` : Distributed flag to configure 5 node distributed setup
+- `--distributed` : Distributed flag to configure 5 nodes distributed setup
 - `--is-km` : IS-KM flag to configure API Manager with Identity Server as Key Manager
-- `--publish-multiple-gateway` : Publish-Multiple-Gateway flag to configure API Manager and seperate GW nodes
+- `--publish-multiple-gateway` : Publish-Multiple-Gateway flag to configure API Manager and separate GW nodes
 
-Execute the following `--help` command to list the supported flags, options and examples on how-to use the `distribute:apim` command
+Execute the following `--help` command to list the supported flags, options and examples on how-to-use the `distribute:apim` command
 
 ```sh
 $ hydrogen distribute:apim --help
