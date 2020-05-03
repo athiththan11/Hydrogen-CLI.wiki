@@ -1,4 +1,4 @@
-**Hydrogen-CLI** is packed with a set of `Datasource` related commands to configure and alter WSO2 Servers (precisely API Manager and Identity Server) to work with supported Databases. The server specific commands are seperated with a tag to ignore the complexity and to focus on specific configurations
+**Hydrogen-CLI** is packed with a set of `Datasource` related commands to configure and alter WSO2 Servers (precisely API Manager and Identity Server) to work with supported Databases. The server-specific commands are separated with a tag to ignore the complexity and to focus on specific configurations
 
 - [Datasource Commands](#datasource-commands)
   - [Datasource APIM Commands](#datasource-apim-commands)
@@ -45,7 +45,7 @@ As an added feature, the Hydrogen CLI is shipped with Docker support to create D
 - `--container` : Creates a Docker container locally for the selected Database (supported databases and Docker image versions can be found [here](Misc.md))
 - `--generate` : Creates databases and tables related to the Datasource configuration inside the Container
 
-Execute the following `--help` command to list the supported flags and examples on how-to use the `datasource:apim` command
+Execute the following `--help` command to list the supported flags and examples on how-to-use the `datasource:apim` command
 
 ```sh
 $ hydrogen datasource:apim --help
@@ -86,7 +86,7 @@ EXAMPLES
 
 ## Datasource IS Commands
 
-IS Datasource commands (subjected by `datasource:is`) are provided to help and configure datasource configuration of WSO2 Identity Server with supported Database vendors (example: `Postgres`, `MySQL`, and etc.). The IS Datasource command contains the following flags
+IS Datasource commands (subjected by `datasource:is`) are provided to help and configure the datasource configuration of WSO2 Identity Server with supported Database vendors (example: `Postgres`, `MySQL`, and etc.). The IS Datasource command contains the following flags
 
 > The IS Datasource command contains only the `--replace` flag. This will be expanded in the future to support various operations on Datasource configurations
 
@@ -97,9 +97,9 @@ IS Datasource commands (subjected by `datasource:is`) are provided to help and c
 As an added feature, the Hydrogen CLI is shipped with Docker support to create Docker containers for respective Databases. Following flags are to determine the creation of databases and to containerize
 
 - `--container` : Creates a Docker container locally for the selected Database (supported databases and Docker image versions can be found [here](Misc.md))
-- `--generate` : Creates databases and tabkes rekated to the Datasource configuration inside the Container
+- `--generate` : Creates databases and tables related to the Datasource configuration inside the Container
 
-Execute the following `--help` command to list the supported flags and examples on how-to use the `datasource:is` command
+Execute the following `--help` command to list the supported flags and examples on how-to-use the `datasource:is` command
 
 ```sh
 $ hydrogen datasource:is --help
