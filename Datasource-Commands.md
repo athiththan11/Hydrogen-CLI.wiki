@@ -1,5 +1,3 @@
-# Datasource Commands
-
 **Hydrogen-CLI** is packed with a set of `Datasource` related commands to configure and alter WSO2 Servers (precisely API Manager and Identity Server) to work with supported Databases. The server specific commands are seperated with a tag to ignore the complexity and to focus on specific configurations
 
 - [Datasource Commands](#datasource-commands)
