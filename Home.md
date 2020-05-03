@@ -6,7 +6,7 @@ Welcome to the Wiki of Hydrogen CLI!!! ✋
 
 ### Table Of Contents
 
-- [Datasource Commands](Datasource.md)
+- [Datasource Commands](#datasource)
   - [Datasource APIM Commands](Datasource.md#datasource-apim-commands)
   - [Datasource IS Commands](Datasource.md#datasource-is-commands)
 - [Misc](Misc.md)
